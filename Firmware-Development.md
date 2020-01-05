@@ -6,6 +6,6 @@ The firmware also requires the 2.27 u8g2 library. You will need to comment out t
 
 `#define U8X8_HAVE_HW_SPI`
 
-Once set up, you should use the following settings:
+Once set up, you should use the following settings in the Arduino IDE:
 
-https://raw.githubusercontent.com/bleckers/brtro-420-better-blazin/master/settings.png
+![](https://raw.githubusercontent.com/bleckers/brtro-420-better-blazin/master/settings.png)
