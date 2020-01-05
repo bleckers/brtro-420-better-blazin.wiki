@@ -1,4 +1,5 @@
 ### [Installation](installation)
 ### [Serial Cable](serial-cable)
+### [Bootloader](bootloader)
 ### [Firmware Updates](firmware-updates)
 ### [Firmware Development](firmware-development)
