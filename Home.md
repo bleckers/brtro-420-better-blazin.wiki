@@ -1,2 +1,2 @@
 ### [Installation](installation)
-### [Firmware Updates](firmware)
+### [Firmware Updates](firmware-updates)
