@@ -1,4 +1,3 @@
-Simple
 You can load the latest precompiled binary file from the firmware directory, without installing the Arduino IDE. You can use the bossa mattairtech port (https://github.com/mattairtech/BOSSA) with the following command (substitute comX with /dev/ttyUSBx under Linux/OSX):
 
 `bossac.exe -i -d --port=COM19 -e -w BRTRO-1.02.bin`
