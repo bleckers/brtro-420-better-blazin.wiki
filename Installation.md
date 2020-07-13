@@ -18,7 +18,7 @@ The thermocouples will need to be replaced (the existing ones are glued in) and 
 
 ![](https://cdn.hackaday.io/images/5918601572931606843.jpg)
 
-You can now put the machine back together and start it up. There is also a reset jumper on the mod board you can short, which will disable the mod and allow you to run the existing firmware as well (after removing the DEBUG I/F jumper). _WARNING: DO NOT RUN BOTH MICROCONTROLLERS AT THE SAME TIME!!!_
+You can now put the machine back together and start it up. There is also a reset jumper on the mod board you can short, which will disable the mod and allow you to run the existing firmware as well (after removing the DEBUG I/F jumper). _WARNING: DO NOT RUN BOTH MICROCONTROLLERS AT THE SAME TIME, IT WILL DAMAGE BOTH MICROCONTROLLERS!!!_
 
 There are two separate PID loops which control the front and back of the oven. By default TC0 corresponds to the back two elements and TC1 corresponds to the front two (the back two and front two elements are individually controlled), but there is a menu option which can be used to swap this around or use both (or a single TC) as an average temp for both channels. Once connected you can determine which TC belongs to which label (TC0/TC1) by holding it to your hand. If the temp decreases when doing so, you have the polarity reversed, so swap the TC wires.
 
