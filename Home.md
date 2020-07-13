@@ -1,4 +1,4 @@
-## IMPORTANT! A user has reported an issue where the firmware can lockup under certain electrical conditions and cause a dangerously high temperature. A 1.04 release has been issued to include a watchdog reset to prevent this. Please update to the 1.04 release before operating!
+### IMPORTANT! A user has reported an issue where the firmware can lockup under certain electrical conditions and cause a dangerously high temperature. A 1.04 release has been issued to include a watchdog reset to prevent this. Please update to the 1.04 release before operating!
 
 ### [Installation](installation)
 ### [Serial Cable](serial-cable)
